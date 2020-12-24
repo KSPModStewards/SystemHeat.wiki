@@ -1,7 +1,5 @@
 First, we need to understand a bit about System Heat parts. Let's inspect some parts' info boxes:
 
-# Part Basics
-
 ## System Heat
 
 ![](https://i.imgur.com/uBCGJjx.png)
