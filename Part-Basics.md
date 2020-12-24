@@ -35,8 +35,4 @@ The Radiates field show you how much heat gets radiated by the radiator, dependi
 
 See how the stock radiator maxes out at 350 K, the High Temperature at 1000K, and the microchannel radiator at 1300 K. Obviously, if you can use a higher temperature radiator, you can! 
 
-# Building Basic Cooling Loops
-
-Let's look at a basic heat rejection scenario. You want to cool a resource converter.
-
 
