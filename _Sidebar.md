@@ -2,8 +2,9 @@
 
 
 **Gameplay**
-* [Managing Heat](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/HeatBasics)
-* [Advanced Heat](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/HeatAdvanced)
+* [Part Basics](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Part-Basics)
+* [Building Loops](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Building-Cooling-Loops)
+* [Advanced Heat](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Advanced-Heat-Management)
 
 **Part Module Configuration**
 
