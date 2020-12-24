@@ -4,14 +4,14 @@ This mod tries to build a cleaner, more predictable system for handling thermal 
 
 The overall concept is as follows:
 * Parts can add heat to or consume heat from a vessel's cooling system
-* The vessel's cooling system is split into Cooling Loops that include some or all of the vessel's parts.
-* Each Cooling Loop functions independently
+* The vessel's cooling system is split into **Cooling Loops** that include some or all of the vessel's parts.
+* Each **Cooling Loop** functions independently
 
 ## Cooling Loops
 
-A Cooling Loop is a set of Parts that are connected together to distribute heat. An example might be a nuclear reactor and four radiators, or really any combination of heat producing or removing parts. Any number of loops can be created on a ship.
+A **Cooling Loop** is a set of Parts that are connected together to distribute heat. An example might be a nuclear reactor and four radiators, or really any combination of heat producing or removing parts. Any number of loops can be created on a ship.
 
-A loop has properties, they can be Basic (part of base mod scope and transparent to players) and Advanced (more related to the system internal)
+A **Cooling Loop** has properties, they can be Basic (part of base mod scope and transparent to players) and Advanced (more related to the system internal)
 * Loop Temperature (Basic)
 * Volume (Advanced)
 * Heat Capacity (Advanced)
