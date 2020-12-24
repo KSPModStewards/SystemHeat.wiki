@@ -43,4 +43,39 @@ That was pretty simple, eh? I hope.... on to the next Scenario!
 
 # Basic Scenario - Two different loops
 
-Ok, so we have our ISRU
+Ok, so we have our ISRU. However, it needs some power to work. I think we'll use a nuclear reactor. I like this one - it's a bit overkill but will keep us in power for a while.
+
+![](https://i.imgur.com/dlTPtLn.png)
+
+Note these thermal parameters! This guy needs a lot more cooling, 800 kW, and has an optimal temperature of 800K instead of the ISRU's 500K. I'm sure that's fiiine....
+
+![](https://i.imgur.com/Vc897YQ.png)
+
+Uh oh. I placed the reactor and these red alerts have appeared! These indicate that the part is currently overheating. Note in the summary panel's left side that the total generation is now 840 kW, and we still only have those 40 kW of radiators from before. I think we'll need more. 
+
+Because that reactor had a temperature of 800K, I think I will use the High Temperature radiators which work well at 1000K. 
+![](https://i.imgur.com/a2Gt0lT.png)
+
+These ones radiate 500 kW, so I will need two. 
+
+![](https://i.imgur.com/WqZVvDL.png)
+
+Adding to the ship, something still seems off! We have enough radiator capacity to get rid of the 840 kW of heat, and the Loop Temperature has stabilized at 786 K, but the ISRU is still in trouble (red icon). We can click the info button to dig in.
+
+![](https://i.imgur.com/1Zb7xsb.png)
+
+Ah, so recall that the ISRU wants a temperature of 500K. We're currently a bit too high - we need to get the temperature down as the reactor is cooking our converter with its hot exhaust.
+
+To do this, let's... **CREATE A NEW COOLING LOOP!**
+
+Creating a new loop is pretty simple. Right click the Reactor, and then use the arrows to change the Loop ID field. That will put it in a new Loop 2.
+
+![](https://i.imgur.com/yl19O0D.png)
+
+Make sure to also change the big radiators to Loop 2 as well. 
+
+![](https://i.imgur.com/O19ttMt.png)
+
+Everything is just peachy now. The two high temp radiators are cooling the reactor, which is isolated from the more sensitive ISRU running in its own loop. 
+
+That more or less covers the basics of System Heat thermal management. 
