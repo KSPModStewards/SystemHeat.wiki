@@ -31,6 +31,6 @@ The Radiates field show you how much heat gets radiated by the radiator, dependi
 
 ![](https://i.imgur.com/7DbR9lz.png) ![](https://i.imgur.com/o2LVBQM.png) ![](https://i.imgur.com/H1hZCYY.png)
 
-See how the stock radiator maxes out at 350 K, the High Temperature at 1000K, and the microchannel radiator at 1300 K. Obviously, if you can use a higher temperature radiator, you can! 
+See how the stock radiator maxes out at 350 K, the High Temperature at 1000K, and the microchannel radiator at 1300 K. Obviously, if you can use a higher temperature radiator, you should! 
 
 
