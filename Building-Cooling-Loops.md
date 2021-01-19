@@ -35,9 +35,9 @@ Here, i'm trying to match the temperature of 500K. I have access to 350K and 100
 Note that the radiators cool 10 kW each and I need 40 kW of cooling. I'll need 4. 
 ![](https://i.imgur.com/HozW8b8.png)
 
-After placing the radiators, a visualization of the loop will show. And hey, look! The Loop Temperature has stabilized at 350K, and everything looks peachy! A couple notes
+After placing the radiators, a visualization of the loop will show. And hey, look! The Loop Temperature has gone up to the nominal temp at 500K, and everything looks peachy! A couple notes
 * This is a simulator, so it might take a few seconds for the system to figure things out
-* There's no real penalty for temperatures being too low. 
+* Cooling doesn't kick in until the loop gets to its nominal temperature. 
 
 That was pretty simple, eh? I hope.... on to the next Scenario!
 
