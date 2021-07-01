@@ -1,10 +1,10 @@
-First, we need to understand a bit about System Heat parts. Let's inspect some parts' info boxes:
+First, we need to understand a bit about System Heat parts. Let's inspect some parts' info boxes, which you find by right clicking in the VAB:
 
 ## System Heat
 
 ![](https://i.imgur.com/uBCGJjx.png)
 
-If you see this system heat box, that means this part participates in the heat simulation. It either adds or removes heat. Various modules on this part will add or remove heat to the system. 
+If you see this System Heat box, that means this part participates in the heat simulation. It either adds or removes heat. Various modules on this part will add or remove heat to the system. Ignore the Added Loop Volume item - we'll get to that later
 
 ## Heat Producing Parts
 
@@ -16,11 +16,11 @@ Heat producing parts have some common properties as shown in the Thermal section
 * **Outlet Temperature**: This shows the part's preferred temperature
 * **Maximum Temperature**: This shows the maximum temperature of the part. Past this it will get damaged or not work. 
 
-Different parts have different properties. Here's a nuclear reactor:
+Different might parts have different properties. Here's a nuclear reactor:
 
 ![](https://i.imgur.com/MpxFUiN.png)
 
-Note the different Outlet Temperature and much higher Heat Generated. 
+Note the different **Outlet Temperature** and much higher **Heat Generated** compared to the **Convert-O-Tron**. 
 
 ## Heat Rejecting Parts
 
