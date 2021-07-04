@@ -10,8 +10,8 @@
 * [Engines](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Engines)
 * [Converters](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Converters)
 * [Harvesters](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Harvesters)
-* [Nuclear Reactors](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/FissionReactors)
-* [Nuclear Thermal Rockets](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/FissionEngines)
+* [Nuclear Reactors](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Nuclear-Reactors)
+* [Nuclear Thermal Rockets](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Nuclear-Thermal-Rockets)
 
 **Part Module Configuration**
 
