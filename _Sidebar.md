@@ -1,10 +1,17 @@
 * [Introduction](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki)
 
 
-**Gameplay**
+**Managing Heat**
 * [Part Basics](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Part-Basics)
 * [Building Loops](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Building-Cooling-Loops)
 * [Advanced Heat](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Advanced-Heat-Management)
+
+**Part Types**
+* [Engines](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Engines)
+* [Converters](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Converters)
+* [Harvesters](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/Harvesters)
+* [Nuclear Reactors](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/FissionReactors)
+* [Nuclear Thermal Rockets](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/FissionEngines)
 
 **Part Module Configuration**
 
