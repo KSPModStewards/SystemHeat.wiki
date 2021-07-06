@@ -8,7 +8,12 @@
 
 # ideas
 
-* No min throttle????
+* No reactor minimum throttle
+* Engine acceleration and deceleration handle 'exhaust' cooling
+* Waste heat only happens when reactor is generating power 
+
+* handle all overspill heat (GCRs, etc) with ModuleSystemHeat
+
 
 # Sequences
 
