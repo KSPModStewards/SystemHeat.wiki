@@ -2,19 +2,19 @@ This module implements a basic engine.
 
     MODULE
     {
-        name = ModuleSystemHeatEngine
-        moduleID = engine
-        systemHeatModuleID = engine
-        engineModuleID = thruster
-        systemPower = 1000
+      name = ModuleSystemHeatEngine
+      moduleID = engine
+      systemHeatModuleID = engine
+      engineModuleID = thruster
+      systemPower = 1000
 
-        systemOutletTemperature = 1000
-        temperatureCurve
-        {
-            key = 0 1.0
-            key = 1000 1.0
-            key = 2000 0.0
-        }
+      systemOutletTemperature = 1000
+      temperatureCurve
+      {
+        key = 0 1.0
+        key = 1000 1.0
+        key = 2000 0.0
+      }
     }
 
 * `moduleID`: the ID of the module. Should be unique on the part.
