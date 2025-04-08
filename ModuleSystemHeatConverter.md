@@ -40,9 +40,9 @@ MODULE
 }
 ```
 
-`moduleID`: the unique ID of this ModuleSystemHeatConverter.  
-`systemHeatModuleID`: the ID of a ModuleSystemHeat to link to.  
-`systemPower`: The power (waste heat energy, kilowatts) given to the loop. 90% of ElectricCharge consumed becomes this.  
-`systemOutletTemperature`: the loop temperature we want to use.  
-`systemEfficiency {}`: the loop temperatures to expect. Conversion rate scales with where we are within this range. X is temperature, Y is multiplier.  
-`shutdownTemperature`: the loop temperature at which this module can no longer operate.  
+* `moduleID`: the unique ID of this ModuleSystemHeatConverter.  
+* `systemHeatModuleID`: the ID of a ModuleSystemHeat to link to.  
+* `systemPower`: The power (waste heat energy, kilowatts) given to the loop. 90% of ElectricCharge consumed becomes this.  
+* `systemOutletTemperature`: the loop temperature we want to use.  
+* `systemEfficiency {}`: the loop temperatures to expect. Conversion rate scales with where we are within this range. X is temperature, Y is multiplier.  
+* `shutdownTemperature`: the loop temperature at which this module can no longer operate.  
