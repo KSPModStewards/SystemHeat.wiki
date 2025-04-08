@@ -1,3 +1,5 @@
+This module inherits from the stock `ModuleResourceConverter`.
+
 ```c
 MODULE
 {
@@ -8,7 +10,7 @@ MODULE
 	systemOutletTemperature = 500
 	systemPower = 450
 	
-	systemEfficiency // conversion rate scales with the loop temp we are at vs the loop temp we need
+	systemEfficiency
 	{
 		key = 0 1
 		key = 500 1
@@ -16,7 +18,7 @@ MODULE
 		key = 1000 0
 	}
 	
-	// usual stuff from stock ModuleResourceConverter 
+	// inherited, important things
 	StartActionName = Start Heater
 	StopActionName = Stop Heater
 	ToggleActionName = Toggle Heater
