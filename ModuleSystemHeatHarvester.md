@@ -1,3 +1,5 @@
+This module inherits from the stock `ModuleResourceHarvester`. All functions concerning stock heat are removed or turned off. Not everything shown is important but may be useful.
+
 ```c
 MODULE
 {
@@ -14,7 +16,7 @@ MODULE
 		key = 650 0.0
 	}
 	
-	// default vital stuff
+	// inherited, vital
 	HarvesterType = 0
 	Efficiency = 1
 	ResourceName = Ore
@@ -31,7 +33,7 @@ MODULE
 		Ratio = 15 // used for systemPower above
 	}
 		
-	// kerbal rank and trait affects performance. Not vital
+	// kerbal rank and trait affect performance. Not vital
 	UseSpecialistBonus = True
 	SpecialistEfficiencyFactor = 0.2
 	SpecialistBonusBase = 0.05
@@ -39,7 +41,7 @@ MODULE
 	SpecialistHeatFactor = 0.1
 	ExperienceEffect = DrillSkill
 	
-	// conditional stuff. Not vital
+	// other things. Not vital
 	ImpactTransform = ImpactTransform
 	ImpactRange = 1.08
 	HarvestThreshold = 0.025
