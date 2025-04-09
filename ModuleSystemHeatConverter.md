@@ -1,4 +1,4 @@
-This module inherits from the stock `ModuleResourceConverter`.
+This module inherits from the stock `ModuleResourceConverter`. All necessary things are given here. Everything concerning stock heat functions are removed or turned off.
 
 ```c
 MODULE
