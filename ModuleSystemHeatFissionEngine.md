@@ -20,9 +20,9 @@ This module implements a basic fission engine. This typically should be included
         } 
 
         // Above this temp, risky
-        NominalTemperature = 1200
+        NominalTemperature = 850
         // Above this temp, reactor takes damage
-        CriticalTemperature = 1400
+        CriticalTemperature = 1300
         // Amount of damage taken by core when over critical temp
         // %/s/K, so with value 0.001, at 200 K over CriticalTemp, reactor takes 0.2% damage/s
         CoreDamageRate = 0.01
