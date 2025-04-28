@@ -24,3 +24,4 @@
 * [ModuleSystemHeatFissionReactor](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatFissionReactor)
 * [ModuleSystemHeatFissionEngine](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatFissionEngine)
 * [ModuleSystemHeatFissionFuelContainer](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatFissionFuelContainer)
+* [ModuleSystemHeatResourceAnimator](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatResourceAnimator)
