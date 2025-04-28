@@ -26,6 +26,6 @@
 			key = 1 1
 		}
 	}
-- `moduleID`: determines the ID of the module. Must be unique on the part, and is necessary for Modules such as `ModuleSystemHeatRadiator` and `ModuleSystemHeatFissionFuelContainer`.
+- `moduleID`: Determines the ID of the module. Must be unique on the part. Is used by other modules to specify which instance of `ModuleSystemHeatColorAnimator` to target.
 
 NOTES: More documentation needed!
