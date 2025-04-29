@@ -21,3 +21,4 @@ ModuleSystemHeat is the main interface between part modules and the heat simulat
   * *Icon_Nuke*: nuclear trefoil, used for nuclear reactors and engines
   * *Icon_Drill*: drill, used for harvesters
   * *Icon_Exchanger*: heat exchanger, used for heat exchangers
+  * *Icon_Snow*: snowflake icon, used for cryogenic fuel containers
