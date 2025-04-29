@@ -1,25 +1,27 @@
-This module implements a basic engine.
+This module provides the basic interface between an engine's throttle response and its interations with a heat loop, replacing the use of the vague and complicated stock function for engine heat production. While the given engine is functional it contributes heat to a loop and will, if so tuned, underperform if the loop temperature is out of favor.
 
-    MODULE
-    {
-      name = ModuleSystemHeatEngine
-      moduleID = engine
-      systemHeatModuleID = engine
-      engineModuleID = thruster
-      systemPower = 1000
+```c
+MODULE
+{
+	name = ModuleSystemHeatEngine
+	moduleID = engine
+	systemHeatModuleID = engine
+	engineModuleID = basicEngine
+	systemPower = 1000
 
-      systemOutletTemperature = 1000
-      temperatureCurve
-      {
-        key = 0 1.0
-        key = 1000 1.0
-        key = 2000 0.0
-      }
-    }
+	systemOutletTemperature = 1000
+	temperatureCurve
+	{
+		key = 0 1.0
+		key = 1000 1.0
+		key = 1300 0.0
+	}
+}
+```
 
-* `moduleID`: the ID of the module. Should be unique on the part.
-* `systemHeatModuleID`: links the part to a specific `ModuleSystemHeat`. If not specified, will use the first one found
-* `engineModuleID` determines which engine or engine mode this module links to. If the engine is multimode, then the `engineModuleID` must equal which engine mode it will link to in `MultiModeEngine`
-* `systemPower`: determines the engine's waste heat output, measured in kilowatts. 
-* `systemOutletTemperature`: determines the nominal operating temperature of the engine, measured in K.
-* `temperatureCurve`: maps loop temperature to engine operational status. temperature is in K. 1.0 determines the engine can operate at the given temperature, 0.0 determines that the engine cannot operate at the given temperature.
+- `moduleID`: The unique identifier of the module.
+- `systemHeatModuleID`: Links the part to a specific `ModuleSystemHeat`. If not specified, will use the first one found.
+- `engineModuleID`: Links to an instance of `ModuleEnginesFX` or its derivatives. If there is more than one engine module (as in any bimodal engine part) this value must match the value of `engineID` within `ModuleEnginesFX` or its derivative. If there is only one such module, keep the default value shown. This key may not even apply in that case but that's untested.
+- `systemPower`: The engine's waste heat output at peak operation and full throttle, measured in kilowatts. 
+- `systemOutletTemperature`: The nominal operating temperature of the engine, measured in kelvins.
+- `temperatureCurve`: Maps loop temperature to engine operational status. X is temperature, in kelvins. Y is operability, measured from 0 to 1.
