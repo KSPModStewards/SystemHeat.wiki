@@ -26,3 +26,4 @@
 * [ModuleSystemHeatFissionFuelContainer](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatFissionFuelContainer)
 * [ModuleSystemHeatColorAnimator](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatColorAnimator)
 * [ModuleSystemHeatResourceAnimator](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatResourceAnimator)
+* [ModuleSystemHeatSink](https://github.com/post-kerbin-mining-corporation/SystemHeat/wiki/ModuleSystemHeatSink)
